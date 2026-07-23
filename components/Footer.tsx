@@ -39,7 +39,7 @@ export default function Footer() {
             </div>
           </div>
           <p className="text-xs text-white/60 leading-relaxed font-sans mt-2">
-            Handcrafted with love and precision. Offering the most premium, elegant, and durable handbags, tote bags, and personalized creations in Mumbai.
+            Handcrafted with love and precision. Offering the most premium, elegant, and durable handbags, tote bags, and personalized creations in Bengaluru.
           </p>
           <div className="flex items-center gap-3 mt-2">
             <a
@@ -117,7 +117,7 @@ export default function Footer() {
             <li className="flex gap-2">
               <MapPin className="w-4 h-4 text-gold-accent shrink-0 mt-0.5" />
               <span className="leading-relaxed text-white/70">
-                Shop No. 7, First Floor, Barar House, 237/243 Abdul Rehman Street, Khokha Bazar, Kalbadevi, Mumbai – 400003
+                Shop no -16, Ground Floor, Canberra Tower, UB City Mall, Vittal Mallya Rd, Bengaluru, Karnataka 560001
               </span>
             </li>
             <li className="flex items-center gap-2">
@@ -146,7 +146,7 @@ export default function Footer() {
         <div className="flex gap-4">
           <span className="text-gold-accent/50">Orders via WhatsApp ONLY</span>
           <span>&bull;</span>
-          <span>Mumbai, India</span>
+          <span>Bengaluru, India</span>
         </div>
       </div>
     </footer>

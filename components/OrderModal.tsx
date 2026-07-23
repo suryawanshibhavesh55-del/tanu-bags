@@ -333,7 +333,7 @@ Thank you.`;
                 type="text"
                 value={landmark}
                 onChange={(e) => setLandmark(e.target.value)}
-                placeholder="e.g. Near Kalbadevi Temple"
+                placeholder="e.g. Near UB City Mall"
                 className="w-full bg-white/5 border border-white/10 rounded-xl py-3 px-4 text-white text-sm placeholder-white/20 focus:outline-none focus:border-gold-accent transition-colors font-sans"
                 disabled={isSubmitting}
               />

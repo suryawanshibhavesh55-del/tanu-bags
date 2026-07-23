@@ -655,13 +655,13 @@ export default function HomePage() {
             <div className="h-[1px] w-20 bg-gold-accent/30 my-0.5" />
             <div className="text-charcoal/80 text-sm font-sans leading-relaxed space-y-4">
               <p>
-                Located in the heart of Mumbai at Kalbadevi, <strong>Tanu Bags</strong> has been serving fashion-forward customers and business resellers with outstanding premium ladies handbags and handcrafted bags.
+                Located in the heart of Bengaluru at UB City Mall, <strong>Tanu Bags</strong> has been serving fashion-forward customers and business resellers with outstanding premium ladies handbags and handcrafted bags.
               </p>
               <p>
                 Our collections showcase a wide variety of stylish bags, featuring customized name embroideries, floral stitch arts, and jeweled handle totes. We serve both retail shoppers looking for a unique touch, and wholesale sellers looking for bulk stock at highly competitive pricing.
               </p>
               <p>
-                Trusted quality, attention to finishing details, and seamless shopping support directly through WhatsApp make us Mumbai&apos;s choice for premium custom bag creations.
+                Trusted quality, attention to finishing details, and seamless shopping support directly through WhatsApp make us Bengaluru&apos;s choice for premium custom bag creations.
               </p>
             </div>
           </div>
@@ -744,7 +744,7 @@ export default function HomePage() {
                     <div>
                       <h4 className="font-serif text-xs font-semibold uppercase tracking-wider text-maroon-primary mb-1">Address</h4>
                       <p className="text-xs text-charcoal/80 font-sans leading-relaxed">
-                        Shop No. 7, First Floor, Barar House, 237/243 Abdul Rehman Street, Khokha Bazar, Kalbadevi, Mumbai – 400003
+                        Shop no -16, Ground Floor, Canberra Tower, UB City Mall, Vittal Mallya Rd, Bengaluru, Karnataka 560001
                       </p>
                     </div>
                   </div>
@@ -816,7 +816,7 @@ export default function HomePage() {
               <div className="flex-grow relative">
                 <iframe
                   title="Tanu Bags Location Map"
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3773.8647734898135!2d72.83151817596825!3d18.948491855653066!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7d1dddf89b917%3A0xe543b59373e7d41f!2sAbdul%20Rehman%20St%2C%20Mumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.975498877114!2d77.59473857579044!3d12.973418815543204!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1677353f47c9%3A0xe744b7d15fc2a57!2sUB%20City!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}
@@ -832,7 +832,7 @@ export default function HomePage() {
                   Click button to navigate with Google Maps
                 </span>
                 <a
-                  href="https://maps.google.com/?q=Barar+House,+237/243+Abdul+Rehman+Street,+Mumbai+-+400003"
+                  href="https://maps.google.com/?q=UB+City+Mall,+Canberra+Tower,+Vittal+Mallya+Rd,+Bengaluru,+Karnataka+560001"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="px-4 py-2 bg-maroon-primary hover:bg-maroon-light text-white rounded-lg font-sans text-[10px] tracking-wider uppercase font-semibold transition-colors"
@@ -901,16 +901,16 @@ export default function HomePage() {
             "telephone": "+917597032329",
             "address": {
               "@type": "PostalAddress",
-              "streetAddress": "Shop No. 7, First Floor, Barar House, 237/243 Abdul Rehman Street, Khokha Bazar, Kalbadevi",
-              "addressLocality": "Mumbai",
-              "addressRegion": "Maharashtra",
-              "postalCode": "400003",
+              "streetAddress": "Shop no -16, Ground Floor, Canberra Tower, UB City Mall, Vittal Mallya Rd",
+              "addressLocality": "Bengaluru",
+              "addressRegion": "Karnataka",
+              "postalCode": "560001",
               "addressCountry": "IN"
             },
             "geo": {
               "@type": "GeoCoordinates",
-              "latitude": 18.948491855653066,
-              "longitude": 72.83151817596825
+              "latitude": 12.9734188,
+              "longitude": 77.5947385
             },
             "url": "https://tanubags.com",
             "openingHoursSpecification": {
